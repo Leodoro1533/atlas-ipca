@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas IPCA · Inflação brasileira</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ec;color:#183934;font:1rem/1.5 "Source Sans 3",system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:clamp(18px,5vw,60px)}header,section,footer{border-top:1px solid #98a69a;padding:20px 0}header{border-top:5px solid}h1{font:clamp(40px,8vw,80px)/1.05 Georgia,serif;margin:16px 0}h2{font:1.6rem Georgia,serif}label,p{margin:8px 0}select,button{padding:8px 14px;font:inherit;color:inherit;background:white;border:1px solid #829a8d;border-radius:4px}button{cursor:pointer}.metrics{display:flex;flex-wrap:wrap;gap:24px 56px}.metrics strong{display:block;font:2.8rem Georgia,serif}.chart{display:grid;gap:6px}.month{display:grid;grid-template-columns:4ch 1fr 8ch;gap:12px;align-items:center;font-variant-numeric:tabular-nums}.rail{height:14px;position:relative;background:linear-gradient(to right,transparent calc(var(--zero) - 1px),#53655d var(--zero),transparent calc(var(--zero) + 1px))}.bar{position:absolute;height:100%;background:#167363}.negative{background:#ac4e32}.rate{text-align:right}footer{font-size:.88rem}a{color:inherit}
+</style>
+<main><header><span>BRASIL / ECONOMIA</span><h1>Atlas IPCA</h1><p>Explore a inflação brasileira, mês a mês, de 2020 a 2024.</p></header>
+<section><label>Ano <select id="year"></select></label></section>
+<section class="metrics" aria-live="polite"><div>Inflação no ano<strong id="total"></strong></div><div>R$ 100 corrigidos<strong id="adjusted"></strong></div></section>
+<section><h2>Variação mensal</h2><div class="chart" id="chart"></div></section>
+<section><button id="download">Baixar CSV do ano</button></section>
+<footer>IPCA · IBGE, série 433 do <a href="https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&amp;dataInicial=01/01/2020&amp;dataFinal=31/12/2024">Banco Central</a>. O acumulado compõe as taxas mensais.</footer></main>
+<script src="dados.js"></script><script src="painel.js"></script></html>
