@@ -9,3 +9,7 @@ Os dados acompanham o projeto e permitem consulta offline. Para baixar novamente
 O fator anual é o produto de (1 + taxa mensal / 100) para os doze meses. Em 2024, o resultado arredondado foi 4,83%. A cesta representa uma simulação pelo índice agregado.
 
 [Fonte dos dados · SGS 433, IPCA mensal](https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2020&dataFinal=31/12/2024)
+
+## Créditos
+
+Projeto de [Rockstar](https://github.com/Leodoro1533).
