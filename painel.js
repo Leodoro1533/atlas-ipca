@@ -10,6 +10,9 @@ const min = Math.min(0, ...rates);
 const range = Math.max(...rates) - min;
 function render() {
   const rows = selected();
+  const peak = Math.max(...rows.map(([, rate]) => rate));
+  document.querySelector("#peak").textContent = number.format(peak) + "%";
+  view(year.value);
   const factor = rows.reduce((value, [, rate]) => value * (1 + rate / 100), 1);
   document.querySelector("#total").textContent = number.format((factor - 1) * 100) + "%";
   document.querySelector("#adjusted").textContent = "R$ " + number.format(100 * factor);
